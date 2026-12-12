@@ -2,7 +2,7 @@
 
 A small app that shows users from JSONPlaceholder. You can search by name, sort by name or city, and click a name to see the user's posts.
 
-Live link: https://YOUR-USERNAME.github.io/user-directory/
+Live link: https://thatsfidan.github.io/user-directory/
 
 ## Run
 
