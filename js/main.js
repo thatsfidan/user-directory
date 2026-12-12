@@ -5,11 +5,18 @@ import { showUsers, showPosts, hidePosts, showMessage } from "./ui.js";
 import { filterUsers } from "./filter.js";
 
 const search = document.getElementById("search");
+const sort = document.getElementById("sort");
 
 let users = [];
 
 function render() {
   const result = filterUsers(users, search.value);
+
+  if (sort.value === "name") {
+    result.sort((a, b) => a.name.localeCompare(b.name));
+  } else {
+    result.sort((a, b) => a.address.city.localeCompare(b.address.city));
+  }
 
   showUsers(result, togglePosts);
 }
@@ -53,5 +60,6 @@ async function start() {
 }
 
 search.addEventListener("input", render);
+sort.addEventListener("change", render);
 
 start();
