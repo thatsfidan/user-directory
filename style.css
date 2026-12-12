@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+input,
+select {
+  padding: 6px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+.name {
+  cursor: pointer;
+  color: blue;
+}
